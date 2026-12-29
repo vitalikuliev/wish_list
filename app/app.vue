@@ -1,6 +1,12 @@
+<script setup lang="ts">
+useHead({ titleTemplate: title => (title ? `${title} - Список подарков` : `Список подарков`) })
+</script>
+
 <template>
-  <div>
+  <UApp>
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />
-  </div>
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
+  </UApp>
 </template>
