@@ -13,8 +13,10 @@
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.170",
+    "@iconify-json/simple-icons": "^1.2.108",
     "@nuxt/ui": "^4.13.3",
     "nuxt": "^4.7.1",
+    "nuxt-auth-utils": "^0.6.5",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.48",
     "vue-router": "^5.7.7"
@@ -23,5 +25,8 @@
     "@nuxt/devtools": "^4.4.0",
     "@nuxt/eslint": "^1.17.0",
     "eslint": "^10.17.0"
+  },
+  "overrides": {
+    "h3": "^1.13.0"
   }
 }
