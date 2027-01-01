@@ -4,5 +4,12 @@
         "source.fixAll.eslint": "explicit"
     },
     "prettier.enable": false,
-    "eslint.validate": ["javascript", "typescript", "vue"]
+    "eslint.validate": [
+        "javascript",
+        "typescript",
+        "vue"
+    ],
+    "cSpell.words": [
+        "Nuxt"
+    ]
 }
